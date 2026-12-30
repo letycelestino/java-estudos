@@ -12,6 +12,7 @@ public class Ex_04 {
             System.out.println("[2] - Listar");
             System.out.println("[3] - Buscar");
             System.out.println("[4] - Remover");
+            System.out.println("[5] - Atualizar preço");
             System.out.println("[0] - Sair");
             System.out.print("\nDigite uma opção ou (0 para sair): ");
             op = ent.nextInt();
@@ -68,6 +69,23 @@ public class Ex_04 {
 
                     for (Frutas f : lista) {
                         System.out.printf("\nCarrinho: %s - R$ %.2f", f.nome, f.preco);
+                    }
+                    break;
+                case 5:
+                    System.out.println("Qual fruta deseja mudar o preço? - ");
+                    String buscar = ent.nextLine();
+                    boolean achei = false;
+                    for (int i = 0; i < lista.size(); i++) {
+                        if (lista.get(i).nome.equalsIgnoreCase(buscar)) {
+                            System.out.print("Digite um novo preço: ");
+                            double novoPreco = ent.nextDouble();
+                            ent.nextLine();
+                            lista.set(i, new Frutas(lista.get(i).nome, novoPreco));
+                            achei = true;
+                        }
+                    }
+                    if (!achei) {
+                        System.out.println("Fruta não encontrada!");
                     }
                     break;
                 case 0:
