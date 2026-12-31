@@ -7,7 +7,13 @@ public class Principal {
         catalogo.add(new CapaDura("Não É Ela" , "Mary Kubica" , 320 , 60.07));
         catalogo.add(new CapaNormal("Jantar Secreto" , "Raphael Montes" , 368 , 49.78));
         catalogo.add(new Ebook("Mentirosos" , "E.Lockhart" , 272 , 25.00));
+        ArrayList<Livro> carrinho = new ArrayList<>();
+        carrinho.add(catalogo.get(1));
         for (Livro l : catalogo) {
+            l.exibir();
+        }
+        System.out.println("\nCARRINHO");
+        for (Livro l : carrinho) {
             l.exibir();
         }
     }
