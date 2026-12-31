@@ -29,11 +29,9 @@ public class Livro {
     }
 
     void exibir() {
-        System.out.println("*EBOOK DE BRINDE PELA PRIMEIRA COMPRA*");
         System.out.println("Título: " + titulo);
         System.out.println("Autor: " + autor);
         System.out.println("Páginas: " + paginas);
         System.out.printf("Valor: R$ %.2f%n" , valor);
-        System.out.println("O E-Book chegará no email cadastrado!");
     }
 }

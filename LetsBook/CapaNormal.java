@@ -10,12 +10,9 @@ public class CapaNormal extends Livro {
 
     @Override
     void exibir() {
-        System.out.println("\nCUPOM DE 10% DE DESCONTO EM LIVROS A PARTIR DE R$ 60,00!");
         System.out.println("Título: " + titulo);
         System.out.println("Autor: " + autor);
         System.out.println("Páginas: " + paginas);
         System.out.printf("Valor: R$ %.2f%n" , getValor());
-        System.out.println("TAXA FRETE: R$ 20,00");
-        System.out.printf("Valor total: R$ %.2f%n" , valorFinal());
     }
 }
